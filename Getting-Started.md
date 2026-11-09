@@ -1,5 +1,3 @@
-<h1 align="center">Getting Started</h1>
-
 <h2>Installation</h2>
 
 Knight Shell has an easy way to be installed, having only a little bit of
