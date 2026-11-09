@@ -15,10 +15,10 @@ The OS in which we can use Knight Shell are specified after:
 
 In this section we can select every single distro based on this 3 bases:
 
-#### Arch Based Distros
+#### [Arch Based Distros](https://archlinux.org/)
 
-#### Debian Based Distros
+#### [Debian Based Distros](https://debian.org/)
 
-#### Fedora Based Distros
+#### [Fedora Based Distros](https://fedoraproject.org/)
 
 
