@@ -11,7 +11,7 @@ steps for installing it:
 
 The OS in which we can use Knight Shell are specified after:
 
-### Linux
+### [Linux](https://github.com/torvalds/Linux.git)
 
 In this section we can select every single distro based on this 3 bases:
 
