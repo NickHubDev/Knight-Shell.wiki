@@ -7,4 +7,18 @@ steps for installing it:
 2. After this the `install.sh` file going to start the installation with using `y` or **enter**.
 3. If you want a personalized config for your shell create an **ksh folder** and into it an config.sh file that start at the start of execution.
 
+## Operative Systems
+
+The OS in which we can use Knight Shell are specified after:
+
+### Linux
+
+In this section we can select every single distro based on this 3 bases:
+
+#### Arch Based Distros
+
+#### Debian Based Distros
+
+#### Fedora Based Distros
+
 
